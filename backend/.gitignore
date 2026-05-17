@@ -1,0 +1,27 @@
+/vendor
+/.idea
+/.vscode
+.env
+.env.backup
+.env.production
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/.phpunit.result.cache
+
+# Laravel-specific storage files
+/storage/*.key
+/storage/app/public/*
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+
+# Ignore uploaded avatars but keep the directory structure
+/storage/app/avatars/*
+!/storage/app/avatars/.gitignore
+
+# Public storage symlink itself
+/public/storage
